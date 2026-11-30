@@ -20,7 +20,7 @@
     "@fastify/cookie": "^11.0.2",
     "@fastify/formbody": "^9.0.0",
     "@fastify/multipart": "^10.1.2",
-    "@fastify/static": "^10.1.5",
+    "@fastify/static": "^11.0.0",
     "@fastify/websocket": "^11.2.0",
     "@prisma/client": "^5.21.1",
     "bcryptjs": "^3.0.3",
